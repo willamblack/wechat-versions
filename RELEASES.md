@@ -3,10 +3,11 @@
 按版本号各段数值倒序排列；同版本再按构建号倒序。原有 `v` 和日期后缀保留。
 GitHub 原生 Releases 页面有自己的排序规则，本页提供稳定的版本顺序。
 
-共 125 个版本。
+共 126 个版本。
 
 | 版本 | 构建号 | 发布说明 | 安装包 | 校验文件 |
 | --- | ---: | --- | --- | --- |
+| 4.2.1.99 | 270691 | [查看 Release](https://github.com/willamblack/wechat-versions/releases/tag/4.2.1.99_270691) | [下载 DMG](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.99_270691/WeChatMac-4.2.1.99_270691.dmg) | [SHA-256](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.99_270691/WeChatMac-4.2.1.99_270691.dmg.sha256) |
 | 4.2.1.98 | 270690 | [查看 Release](https://github.com/willamblack/wechat-versions/releases/tag/4.2.1.98_270690) | [下载 DMG](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.98_270690/WeChatMac-4.2.1.98_270690.dmg) | [SHA-256](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.98_270690/WeChatMac-4.2.1.98_270690.dmg.sha256) |
 | 4.2.1.96 | 270688 | [查看 Release](https://github.com/willamblack/wechat-versions/releases/tag/4.2.1.96_270688) | [下载 DMG](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.96_270688/WeChatMac-4.2.1.96_270688.dmg) | [SHA-256](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.96_270688/WeChatMac-4.2.1.96_270688.dmg.sha256) |
 | 4.2.1.12 | 270604 | [查看 Release](https://github.com/willamblack/wechat-versions/releases/tag/4.2.1.12_270604) | [下载 DMG](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.12_270604/WeChatMac-4.2.1.12_270604.dmg) | [SHA-256](https://github.com/willamblack/wechat-versions/releases/download/4.2.1.12_270604/WeChatMac-4.2.1.12_270604.dmg.sha256) |
